@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1",
+    "nombre": "Globo Metálico",
+    "precio": 50,
+    "imagen": "globos.png",
+    "detalle": "Globo de helio de 18 pulgadas, ideal para cumpleaños. Disponible en varios colores."
+  },
+  {
+    "id": "2",
+    "nombre": "Caja Sorpresa",
+    "precio": 720,
+    "imagen": "cajas.png",
+    "detalle": "Hermosa caja decorada a mano. Incluye 5 globos pequeños y dulces importados."
+  },
+  {
+    "id": "3",
+    "nombre": "Caja Globos",
+    "precio": 120,
+    "imagen": "globos.png",
+    "detalle": "Hermosa caja decorada a mano. Incluye 5 globos pequeños y dulces importados."
+  },
+  {
+    "id": "4",
+    "nombre": "Caja Sorpresa",
+    "precio": 720,
+    "imagen": "cajas.png",
+    "detalle": "Hermosa caja decorada a mano. Incluye 5 globos pequeños y dulces importados."
+  },
+  {
+    "id": "5",
+    "nombre": "Caja Sorpresa",
+    "precio": 720,
+    "imagen": "cajas.png",
+    "detalle": "Hermosa caja decorada a mano. Incluye 5 globos pequeños y dulces importados."
+  }
+]
